@@ -1,0 +1,75 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header & Nav */
+.header {
+    background: #333;
+    color: #fff;
+    padding: 1rem 0;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+}
+
+.nav-list li {
+    margin-left: 20px;
+}
+
+.nav-list a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu-icon {
+    display: none; /* Скрыто на десктопах */
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Адаптивность (Mobile First или Desktop First) */
+@media (max-width: 768px) {
+    .nav-list {
+        display: none; 
+    }
+
+    .menu-icon {
+        display: block; /* Показываем иконку меню */
+    }
+
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+}
+
+.hero {
+    text-align: center;
+    padding: 50px 0;
+}
+
+.arrow-icon {
+    font-size: 2rem;
+    margin-top: 20px;
+    color: #007bff;
+}
